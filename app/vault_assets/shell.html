@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="aegis-csrf" content="__CSRF_TOKEN__" />
+  <title>AEGIS-PR // Command Center</title>
+  <link rel="stylesheet" href="/vault-assets/styles.css" />
+</head>
+<body>
+  <div class="layout" id="vault-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">AEGIS-PR</div>
+        <div class="brand-sub">Zero-Cost Stealth Vault</div>
+      </div>
+      <nav class="nav" id="main-nav">
+        <button class="nav-btn active" data-view="overview">Command Overview</button>
+        <button class="nav-btn" data-view="contents">Press &amp; Copy Studio</button>
+        <button class="nav-btn" data-view="media">Image Customizer</button>
+        <button class="nav-btn" data-view="documents">Document Vault</button>
+        <button class="nav-btn" data-view="camera">Field Camera</button>
+        <button class="nav-btn" data-view="calendar">Calendar &amp; Reminders</button>
+        <button class="nav-btn" data-view="meta">Meta Social Bridge</button>
+        <button class="nav-btn" data-view="health">Dual Health Hub</button>
+        <button class="nav-btn" data-view="security">Security &amp; Passkeys</button>
+      </nav>
+      <div class="sidebar-foot">
+        <div class="pill" id="net-pill">Online</div>
+        <div class="pill" id="queue-pill">Queue: 0</div>
+      </div>
+    </aside>
+
+    <div class="main-col">
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 id="view-title">Command Overview</h1>
+        </div>
+        <div class="topbar-right">
+          <button type="button" class="btn btn-sm" id="btn-sync-queue">Sync Offline</button>
+          <button type="button" class="btn btn-sm" id="btn-notif-bell">Alerts (<span id="notif-count">0</span>)</button>
+          <button type="button" class="btn btn-danger" id="btn-panic-cloak" title="Esc twice or Ctrl+Shift+X">PANIC CLOAK</button>
+        </div>
+      </header>
+
+      <main class="workspace" id="workspace-root"></main>
+    </div>
+  </div>
+
+  <div class="toast-stack" id="toast-stack"></div>
+  <script type="module" src="/vault-assets/app.js"></script>
+</body>
+</html>

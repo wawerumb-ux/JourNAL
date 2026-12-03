@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 3 3" shape-rendering="crispEdges">
+  <!-- Simple 3x3 grid for Buses guide: highlight forbidden tiles (e.g., top-left, center, bottom-right) -->
+  <rect x="0" y="0" width="1" height="1" fill="#ffcccc" />
+  <rect x="1" y="1" width="1" height="1" fill="#ffcccc" />
+  <rect x="2" y="2" width="1" height="1" fill="#ffcccc" />
+  <rect x="0" y="0" width="3" height="3" fill="none" stroke="#000" stroke-width="0.05" />
+  <line x1="1" y1="0" x2="1" y2="3" stroke="#000" stroke-width="0.02" />
+  <line x1="2" y1="0" x2="2" y2="3" stroke="#000" stroke-width="0.02" />
+  <line x1="0" y1="1" x2="3" y2="1" stroke="#000" stroke-width="0.02" />
+  <line x1="0" y1="2" x2="3" y2="2" stroke="#000" stroke-width="0.02" />
+</svg>
